@@ -1,4 +1,4 @@
-# Job Radar
+# InboxOps
 
 Job Radar collects LinkedIn job alert emails into a Google Sheet, so all the jobs
 end up in one list instead of scattered across your inbox.
